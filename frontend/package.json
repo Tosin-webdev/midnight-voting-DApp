@@ -1,0 +1,38 @@
+{
+  "name": "@voting-compact/frontend",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@voting-compact/api": "*",
+    "@voting-compact/contract": "*",
+    "@midnight-ntwrk/compact-runtime": "^0.16.0",
+    "@midnight-ntwrk/dapp-connector-api": "^4.0.0",
+    "@midnight-ntwrk/ledger-v8": "^8.0.3",
+    "@midnight-ntwrk/midnight-js-fetch-zk-config-provider": "^4.0.0",
+    "@midnight-ntwrk/midnight-js-indexer-public-data-provider": "^4.0.0",
+    "@midnight-ntwrk/midnight-js-http-client-proof-provider": "^4.0.0",
+    "@midnight-ntwrk/midnight-js-network-id": "^4.0.0",
+    "@midnight-ntwrk/midnight-js-types": "^4.0.0",
+    "events": "^3.3.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "semver": "^7.6.3"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.11",
+    "@types/react-dom": "^18.3.1",
+    "@types/semver": "^7.5.8",
+    "@vitejs/plugin-react": "^4.3.3",
+    "vite": "^7.0.0",
+    "vite-plugin-node-polyfills": "^0.26.0",
+    "vite-plugin-wasm": "^3.6.0",
+    "typescript": "^5.9.3",
+    "@types/node": "^22.0.0"
+  }
+}
