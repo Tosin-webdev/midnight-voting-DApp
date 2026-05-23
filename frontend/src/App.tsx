@@ -335,7 +335,7 @@ function VotingScreen({ api }: { api: VotingAPI }) {
             ).map(([k, v]) => (
               <tr key={k} style={{ borderBottom: "1px solid #222" }}>
                 <td style={{ padding: "4px 8px", color: "#888" }}>{k}</td>
-                <td style={{ padding: "4px 8px", wordBreak: "break-all" }}>
+                <td style={{ padding: "4px 8px", wordBreak: "break-all", fontFamily: k === "Contract" || k === "Your voter PK" ? "monospace" : "inherit" }}>
                   {v}
                 </td>
               </tr>
